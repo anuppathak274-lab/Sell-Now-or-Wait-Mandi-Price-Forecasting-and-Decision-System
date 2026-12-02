@@ -1,0 +1,32 @@
+{
+  "raw_rows": 23489,
+  "raw_distinct_commodity_labels": 15,
+  "raw_distinct_market_labels": 19,
+  "duplicate_rows_removed": 233,
+  "rows_dropped_unrecognised_names": 0,
+  "clean_commodities": [
+    "Onion",
+    "Potato",
+    "Tomato"
+  ],
+  "clean_markets": [
+    "Agra",
+    "Azadpur",
+    "Bengaluru",
+    "Kolkata",
+    "Lasalgaon"
+  ],
+  "rows_dropped_missing_price_or_date": 440,
+  "daily_typo_rows_removed": 91,
+  "series": 15,
+  "weekly_cells": 5474,
+  "weekly_outliers_flagged": 1,
+  "weeks_imputed_short_gaps": 295,
+  "weeks_left_missing_long_gaps": 19,
+  "pct_weeks_missing_before_cleaning": 5.75,
+  "date_range": [
+    "2019-01-06",
+    "2025-12-28"
+  ],
+  "data_source": "SIMULATED (no real data supplied; numbers are NOT findings about Indian mandis)"
+}
